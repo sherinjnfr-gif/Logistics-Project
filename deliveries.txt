@@ -1,0 +1,2 @@
+colombo -> jaffna | Truck | 420 km | Charge: 46900.00 LKR
+galle -> trincomalee | Truck | 950 km | Charge: 108458.33 LKR
